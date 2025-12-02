@@ -1,0 +1,173 @@
+# ===================================
+# 프로젝트별 제외 항목
+# ===================================
+
+# 사용하지 않는 이전 프로젝트 폴더들
+appjsonify/
+hongoringgo/
+paper_table_extractor/
+test_projec/
+
+# 대용량 AI 모델 파일들 (14GB+)
+models/qwen2.5-vl/Qwen2.5-Omni/
+models/qwen2.5-vl/Qwen2.5-VL-7B-Instruct/
+models/qwen2.5-vl/mome_multi_dataset_model/
+# 체크포인트 파일들
+**/checkpoint-*/
+*.safetensors
+*.pt
+*.pth
+*.bin
+
+# 대용량 데이터셋 (5GB+)
+datasets/
+# 데이터셋 다운로드 스크립트는 유지하되 실제 데이터는 제외
+!datasets/download_datasets.py
+!datasets/*.md
+
+# 모델 출력 결과 및 임시 파일
+models/qwen2.5-vl/outputs/
+outputs/
+output/
+results/
+temp/
+tmp/
+
+# 테스트용 PDF 파일들 (프로젝트 문서 제외)
+*.pdf
+# 프로젝트 설명용 PDF는 포함 (필요시 주석 해제)
+# !README.pdf
+# !docs/*.pdf
+
+# Celery 관련 로그 파일들
+celery_*.log
+nohup.out
+
+# ===================================
+# 일반 개발 환경
+# ===================================
+
+# Artifacts 폴더 (생성된 문서 및 HTML 파일들)
+langgraph/artifacts/
+backend/test/artifacts/
+
+# Python 관련
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+*.pyc
+*.pyo
+
+# Node.js 관련
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+.pnpm-debug.log*
+
+# Frontend 빌드
+frontend/dist/
+frontend/build/
+frontend/.next/
+frontend/out/
+
+# 환경 변수 및 설정
+.env
+.env.*
+!.env.example
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+.python-version
+
+# 데이터베이스
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE 설정
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+.history/
+
+# OS 관련
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# 로그 파일
+*.log
+logs/
+*.log.*
+
+# 백업 파일
+*.bak
+*.backup
+*.old
+*~
+
+# 압축 파일 (필요시)
+# *.zip
+# *.tar.gz
+# *.rar
+
+# Docker
+.dockerignore
+docker-compose.override.yml
+
+# Coverage 리포트
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb
+
+# 기타
+.mypy_cache/
+.dmypy.json
+dmypy.json
